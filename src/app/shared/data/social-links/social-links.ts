@@ -1,3 +1,6 @@
+/**
+ * Contains the application's social and contact links.
+ */
 export const SOCIAL_LINKS = [
   {
     label: 'LinkedIn',

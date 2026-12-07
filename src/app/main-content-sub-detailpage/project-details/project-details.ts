@@ -4,6 +4,9 @@ import { RoundSticker } from '../../shared/components/round-sticker/round-sticke
 import { Header } from '../../shared/components/header/header';
 import { TranslatePipe } from '@ngx-translate/core';
 
+/**
+ * Represents a project shown on the project details page.
+ */
 interface Project {
   id: string;
   title: string;
@@ -22,17 +25,35 @@ interface Project {
   styleUrl: './project-details.scss',
   templateUrl: './project-details.html',
 })
+/**
+ * Displays details for the currently selected project.
+ */
 export class ProjectDetails {
   private readonly route = inject(ActivatedRoute);
 
+  /**
+   * Gets the project identifier from the route parameters.
+   *
+   * @returns The route project identifier or an empty string.
+   */
   get projectId(): string {
     return this.route.snapshot.paramMap.get('id') ?? '';
   }
 
+  /**
+   * Gets the project matching the current route identifier.
+   *
+   * @returns The matching project or undefined when no match exists.
+   */
   get project(): Project | undefined {
     return projects.find(item => item.id === this.projectId);
   }
 
+  /**
+   * Gets the project that follows the current project.
+   *
+   * @returns The next project or undefined when the current project is unknown.
+   */
   get nextProject(): Project | undefined {
     const index = projects.findIndex(item => item.id === this.projectId);
 

@@ -10,6 +10,9 @@ import { TranslatePipe } from '@ngx-translate/core';
   templateUrl: './legalnotice.html',
 })
 
+/**
+ * Displays the legal notice page content.
+ */
 export class Legalnotice {
   content = {
     title: 'legalNotice.title',

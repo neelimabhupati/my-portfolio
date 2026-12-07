@@ -12,6 +12,9 @@ import { MyProjects} from './main-content-homepage/my-projects/my-projects';
   styleUrl: './app.scss',
   templateUrl: './app.html',
 })
+/**
+ * Defines the root application component.
+ */
 export class App {
   protected readonly title = signal('my-portfolio');
 }

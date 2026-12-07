@@ -7,6 +7,9 @@ import { TranslatePipe } from '@ngx-translate/core';
   styleUrl: './colleagues-thoughts.scss',
   templateUrl: './colleagues-thoughts.html',
 })
+/**
+ * Displays testimonials from colleagues.
+ */
 export class ColleaguesThoughts {
   readonly testimonials = [
     {

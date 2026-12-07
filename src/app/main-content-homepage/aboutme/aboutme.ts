@@ -7,6 +7,9 @@ import { TranslatePipe } from '@ngx-translate/core';
   templateUrl: './aboutme.html',
 })
 
+/**
+ * Displays the About Me section.
+ */
 export class Aboutme {
   readonly eyebrow = 'about.eyebrow';
   readonly heading = 'about.heading';

@@ -6,6 +6,12 @@ type ContactResponse = {
   error?: string;
 };
 
+/**
+ * Checks whether an unknown value is a contact endpoint response.
+ *
+ * @param value - Value to validate.
+ * @returns Whether the value has a valid contact response shape.
+ */
 function isContactResponse(value: unknown): value is ContactResponse {
   return (
     typeof value === 'object' &&
@@ -21,6 +27,9 @@ function isContactResponse(value: unknown): value is ContactResponse {
   styleUrl: './contact-me.scss',
   templateUrl: './contact-me.html',
 })
+/**
+ * Displays the contact form and submits it to the PHP endpoint.
+ */
 export class ContactMe {
   readonly content = {
     eyebrow: 'contact.eyebrow',
@@ -46,6 +55,12 @@ export class ContactMe {
 
   };
 
+  /**
+   * Prevents default submission and sends the form data to the contact endpoint.
+   *
+   * @param event - Form submission event.
+   * @returns A promise that resolves when submission handling completes.
+   */
   async onSubmit(event: SubmitEvent): Promise<void> {
     event.preventDefault();
 

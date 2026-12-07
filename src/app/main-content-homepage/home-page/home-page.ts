@@ -16,4 +16,7 @@ import { Footer } from '../../shared/components/footer/footer';
   templateUrl: './home-page.html',
 })
 
+/**
+ * Displays the complete home page layout.
+ */
 export class HomePage { }

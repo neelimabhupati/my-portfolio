@@ -7,6 +7,9 @@ import { TranslatePipe } from '@ngx-translate/core';
   styleUrl: './footer.scss',
   templateUrl: './footer.html',
 })
+/**
+ * Displays the application footer and its links.
+ */
 export class Footer {
   readonly footerData = {
     homeUrl: '/',

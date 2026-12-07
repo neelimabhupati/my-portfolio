@@ -2,6 +2,9 @@ import { Component } from '@angular/core';
 import { ProjectDetailsButton } from '../../shared/components/project-details-button/project-details-button';;
 import { TranslatePipe } from '@ngx-translate/core';
 
+/**
+ * Represents a project displayed in the portfolio.
+ */
 interface Project {
   id: string;
   title: string;
@@ -15,6 +18,9 @@ interface Project {
   styleUrl: './my-projects.scss',
   templateUrl: './my-projects.html',
 })
+/**
+ * Displays featured and secondary portfolio projects.
+ */
 export class MyProjects {
 
   readonly sectionCopy = {

@@ -6,6 +6,9 @@ import { TranslatePipe } from '@ngx-translate/core';
   styleUrl: './skillset.scss',
   templateUrl: './skillset.html',
 })
+/**
+ * Displays the skill set and peel-off sticker interaction.
+ */
 export class Skillset {
   readonly eyebrow = 'skillset.eyebrow';
   readonly heading = 'skillset.heading';
@@ -40,6 +43,11 @@ export class Skillset {
     { name: 'Materialdesign', icon: '/icons/skills/Materialdesign.png' },
   ];
 
+  /**
+   * Toggles the peeled state of the skill sticker.
+   *
+   * @returns Nothing.
+   */
   togglePeel(): void {
     this.peeled.update((isPeeled) => !isPeeled);
   }
