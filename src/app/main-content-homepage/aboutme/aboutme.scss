@@ -1,6 +1,8 @@
+@use '../../../styles/fonts' as fonts;
+
 .about-section {
   padding: 70px 24px;
-  background: #FFFFFF;
+  background: #ffffff;
   color: #171717;
 
   .about-layout {
@@ -28,7 +30,7 @@
     justify-content: center;
     gap: 16px;
     color: #fff;
-    font-size: 22px;
+    // font-size: 22px;
     filter: drop-shadow(0 12px 12px rgba(0, 0, 0, 0.12));
 
     &-image {
@@ -49,7 +51,7 @@
       transform: translateY(-8px);
     }
 
-    >span {
+    > span {
       position: relative;
       z-index: 1;
       transform: translateY(-8px);
@@ -73,25 +75,51 @@
     }
   }
 
+  .about-status {
+    font-family: fonts.$font-primary;
+    font-size: fonts.$font-size-about-status;
+    font-weight: fonts.$font-weight-regular;
+    font-style: normal;
+    line-height: fonts.$line-height-about-status;
+    letter-spacing: fonts.$letter-spacing-about-status;
+    text-align: justify;
+  }
+
   .about-copy {
     max-width: 460px;
 
     .about-eyebrow {
       margin: 0 0 8px;
-      font-size: 14px;
-      font-weight: 700;
+      // font-size: 14px;
+      // font-weight: 700;
+      margin: 0 0 8px;
       padding-bottom: 10px;
+      font-family: fonts.$font-primary;
+      font-size: 1.25rem;
+      font-weight: fonts.$font-weight-medium;
+      font-style: normal;
+      line-height: 1;
+      letter-spacing: 0;
     }
 
     h2 {
       margin: 0 0 24px;
-      font-size: 48px;
-      line-height: 1;
+      font-family: fonts.$font-primary;
+      font-size: fonts.$font-size-about-heading;
+      font-weight: fonts.$font-weight-bold;
+      font-style: normal;
+      line-height: fonts.$line-height-about-heading;
+      letter-spacing: fonts.$letter-spacing-about-heading;
     }
 
     p:not(.about-eyebrow) {
       margin: 0 0 18px;
-      line-height: 1.45;
+      font-family: fonts.$font-primary;
+      font-size: fonts.$font-size-about-copy;
+      font-weight: fonts.$font-weight-regular;
+      font-style: normal;
+      line-height: fonts.$line-height-about-copy;
+      letter-spacing: fonts.$letter-spacing-about-copy;
     }
 
     .about-cta {
@@ -102,8 +130,15 @@
       border-radius: 999px;
       background: #ffffff;
       color: #171717;
-      font: inherit;
       cursor: pointer;
+
+      font-family: fonts.$font-primary;
+      font-size: fonts.$font-size-about-cta;
+      font-weight: fonts.$font-weight-medium;
+      font-style: normal;
+      line-height: fonts.$line-height-about-cta;
+      letter-spacing: fonts.$letter-spacing-about-cta;
+      text-align: center;
     }
   }
 
@@ -119,7 +154,8 @@
       bottom: -18px;
       width: 200px;
       height: 15px;
-      background: url('/icons/00_Hand-drawn%20lines/01_About%20me/Color%20option%201.png') center / 100% 100% no-repeat;
+      background: url('/icons/00_Hand-drawn%20lines/01_About%20me/Color%20option%201.png') center /
+        100% 100% no-repeat;
       clip-path: inset(0 100% 0 0);
       animation: draw-stroke linear both;
       animation-timeline: view();
@@ -164,7 +200,6 @@
         width: 34px;
         height: 34px;
       }
-
     }
     .about-copy {
       max-width: 100%;
