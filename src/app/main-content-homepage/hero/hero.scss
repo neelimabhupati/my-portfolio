@@ -1,373 +1,404 @@
+@use '../../../styles/fonts' as fonts;
+
 .hero {
+  position: relative;
+  width: min(864px, 100%);
+  height: 489px;
+  min-height: 0;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  color: #fff;
+
+  .hero_content {
     position: relative;
-    width: min(864px, 100%);
-    height: 489px;
-    min-height: 0;
+    width: 100%;
+    height: 100%;
     margin: 0 auto;
-    display: flex;
-    align-items: center;
-    box-sizing: border-box;
+  }
+
+  .hero_greetings {
+    position: absolute;
+    top: 10%;
+    left: 0;
+    padding: 10px 24px;
+    border: 1px solid #fff;
+    border-radius: 30px;
+    background: transparent;
     color: #fff;
+    // font: inherit;
+    cursor: pointer;
+    width: 160px;
+    box-sizing: border-box;
+    white-space: nowrap;
+    overflow: hidden;
+    transition:
+      width 0.8s ease,
+      background-color 0.4s ease,
+      border-color 0.4s ease;
 
-    .hero_content {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        margin: 0 auto;
+    &.expanded {
+      width: 250px;
+      background-color: rgb(97, 29, 206);
+      border-color: rgb(28, 24, 24);
+      transition:
+        width 0.6s ease,
+        background-color 0.4s ease,
+        border-color 0.4s ease;
+    }
+  }
+
+  .hero_greeting_emoji {
+    position: absolute;
+    top: calc(10% - 30px);
+    left: 200px;
+    z-index: 1;
+    font-size: 36px;
+    line-height: 1;
+    opacity: 0;
+    animation: greetingEmojiRise 0.8s ease both;
+  }
+
+  .hero_greetings,
+  .hero_contact {
+    font-family: fonts.$font-primary;
+    font-weight: fonts.$font-weight-medium;
+    font-size: fonts.$font-size-button;
+    line-height: fonts.$line-height-button;
+    letter-spacing: fonts.$letter-spacing-button;
+    font-style: normal;
+    text-align: justify;
+  }
+
+  @keyframes greetingEmojiRise {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
     }
 
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 
-    .hero_greetings {
-        position: absolute;
-        top: 10%;
-        left: 0;
-        padding: 10px 24px;
-        border: 1px solid #fff;
-        border-radius: 30px;
-        background: transparent;
-        color: #fff;
-        font: inherit;
-        cursor: pointer;
-        width: 160px;
-        box-sizing: border-box;
-        white-space: nowrap;
-        overflow: hidden;
-        transition: width 0.8s ease, background-color 0.4s ease, border-color 0.4s ease;
+  .hero_title {
+    position: absolute;
+    top: 27%;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    // font-size: 128px;
+    // line-height: 0.95;
 
-
-        &.expanded {
-            width: 250px;
-            background-color: rgb(97, 29, 206);
-            border-color: rgb(28, 24, 24);
-            transition: width 0.6s ease, background-color 0.4s ease, border-color 0.4s ease;
-
-        }
-
+    span {
+      display: block;
     }
 
-    .hero_greeting_emoji {
-
-        position: absolute;
-        top: calc(10% - 30px);
-        left: 200px;
-        z-index: 1;
-        font-size: 36px;
-        line-height: 1;
-        opacity: 0;
-        animation: greetingEmojiRise 0.8s ease both;
+    span:first-child {
+      text-align: left;
     }
 
-    @keyframes greetingEmojiRise {
-        from {
-            opacity: 0;
-            transform: translateY(20px);
-        }
-
-        to {
-            opacity: 1;
-            transform: translateY(0);
-        }
+    span:last-child {
+      margin-top: 0.2em;
+      text-align: right;
     }
 
-    .hero_title {
-        position: absolute;
-        top: 27%;
-        left: 0;
-        width: 100%;
-        margin: 0;
-        font-size: 128px;
-        line-height: 0.95;
-
-        span {
-            display: block;
-        }
-
-        span:first-child {
-            text-align: left;
-        }
-
-        span:last-child {
-            margin-top: 0.20em;
-            text-align: right;
-        }
-
-        .hero_title_letter {
-            display: inline-block;
-        }
-
-        .hero_title_letter.is-uppercase:hover {
-            cursor: pointer;
-            color: red;
-            text-transform: lowercase;
-        }
-
-        .hero_title_letter.is-lowercase:hover {
-            cursor: pointer;
-            color: red;
-            text-transform: uppercase;
-        }
+    .hero_title_letter {
+      display: inline-block;
     }
 
-    .hero_contact {
-        position: absolute;
-        right: -60px;
-        bottom: -30px;
-        text-align: end;
-        padding: 12px 28px;
-        border: 1px solid rgb(68, 24, 24);
-        border-radius: 30px;
-        box-shadow: 0 4px rgb(236, 10, 10);
-        background: transparent;
-        color: #fff;
-        font: inherit;
-        cursor: pointer;
+    .hero_title_letter.is-uppercase:hover {
+      cursor: pointer;
+      color: red;
+      text-transform: lowercase;
     }
 
-    .hero_photo {
-        position: absolute;
-        top: 12%;
-        right: 1%;
-        z-index: 0;
-        width: 180px;
-        margin: 0;
-        padding: 12px 12px 16px;
-        background: #fff;
-        color: #111;
-        text-align: center;
-        transform: rotate(8deg);
+    .hero_title_letter.is-lowercase:hover {
+      cursor: pointer;
+      color: red;
+      text-transform: uppercase;
+    }
+  }
 
-        img {
-            display: block;
-            width: 100%;
-            aspect-ratio: 1;
-            object-fit: cover;
-            filter: grayscale(100%);
-        }
+  .hero_title {
+    font-family: fonts.$font-primary;
+    font-size: fonts.$font-size-hero-title;
+    font-weight: fonts.$font-weight-bold;
+    font-style: normal;
+    line-height: fonts.$line-height-hero-title;
+    letter-spacing: fonts.$letter-spacing-hero-title;
+    margin: 0;
+  }
 
-        img:hover {
-            filter: none;
-        }
+  .hero_contact {
+    position: absolute;
+    right: -60px;
+    bottom: -30px;
+    text-align: end;
+    padding: 12px 28px;
+    border: 1px solid rgb(68, 24, 24);
+    border-radius: 30px;
+    box-shadow: 0 4px rgb(236, 10, 10);
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+  }
 
-        figcaption {
-            padding-top: 10px;
-            font-weight: bold;
+  .hero_photo {
+    position: absolute;
+    top: 12%;
+    right: 1%;
+    z-index: 0;
+    width: 180px;
+    margin: 0;
+    padding: 12px 12px 16px;
+    background: #fff;
+    color: #111;
+    text-align: center;
+    transform: rotate(8deg);
 
-            span:last-child {
-                display: none;
-            }
-        }
-
-        img:hover+figcaption {
-            span:first-child {
-                display: none;
-            }
-
-            span:last-child {
-                display: inline;
-            }
-        }
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      filter: grayscale(100%);
     }
 
+    img:hover {
+      filter: none;
+    }
+
+    figcaption {
+      padding-top: 10px;
+      span:last-child {
+        display: none;
+      }
+    }
+
+    img:hover + figcaption {
+      span:first-child {
+        display: none;
+      }
+
+      span:last-child {
+        display: inline;
+      }
+    }
+  }
+
+  .hero_photo {
+    figcaption {
+      font-family: fonts.$font-handwritten;
+      font-size: fonts.$font-size-hero-name;
+      font-weight: fonts.$font-weight-bold;
+      font-style: normal;
+      line-height: fonts.$line-height-hero-name;
+      letter-spacing: fonts.$letter-spacing-hero-name;
+    }
+  }
 }
 
 .hero_social_media {
-    position: absolute;
-    left: 30px;
-    bottom: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+  position: absolute;
+  left: 30px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 
-    img {
-        display: block;
-        width: 40px;
-        height: 40px;
-    }
+  img {
+    display: block;
+    width: 40px;
+    height: 40px;
+  }
 
-    :hover{
-        background-color: rgb(14, 14, 240);
-        border-radius: 50%;
-        border: none;
-    }
+  :hover {
+    background-color: rgb(14, 14, 240);
+    border-radius: 50%;
+    border: none;
+  }
 }
 
 @media (max-width: 399px) {
-    .hero {
-        width: 100%;
-        height: calc(100svh - 90px);
-        min-height: 360px;
+  .hero {
+    width: 100%;
+    height: calc(100svh - 90px);
+    min-height: 360px;
 
-        .hero_content {
-            height: 100%;
-            display: block;
-        }
-
-        .hero_greetings {
-            top: 9%;
-            left: 8px;
-            width: auto;
-            padding: 5px 12px;
-            font-size: 12px;
-        }
-
-        .hero_title {
-            top: 19%;
-            left: 8px;
-            width: calc(100% - 16px);
-            font-size: clamp(38px, 10vw, 64px);
-            line-height: 1.05;
-
-            span:first-child {
-                margin-top: 0.2em;
-                text-align: center;
-            }
-
-            span:last-child {
-                margin-top: 0.2em;
-                text-align: center;
-            }
-        }
-
-        .hero_contact {
-            right: 8px;
-            bottom: 50%;
-            padding: 8px 18px;
-            font-size: 12px;
-        }
-
-        .hero_photo {
-            top: 54%;
-            right: auto;
-            left: 50%;
-            width: clamp(128px, 38vw, 155px);
-            transform: translateX(-50%) rotate(8deg);
-        }
+    .hero_content {
+      height: 100%;
+      display: block;
     }
 
-    .hero_social_media {
-        display: none;
+    .hero_greetings {
+      top: 9%;
+      left: 8px;
+      width: auto;
+      padding: 5px 12px;
+      font-size: 12px;
     }
+
+    .hero_title {
+      top: 19%;
+      left: 8px;
+      width: calc(100% - 16px);
+      font-size: clamp(38px, 10vw, 64px);
+      line-height: 1.05;
+
+      span:first-child {
+        margin-top: 0.2em;
+        text-align: center;
+      }
+
+      span:last-child {
+        margin-top: 0.2em;
+        text-align: center;
+      }
+    }
+
+    .hero_contact {
+      right: 8px;
+      bottom: 50%;
+      padding: 8px 18px;
+      font-size: 12px;
+    }
+
+    .hero_photo {
+      top: 54%;
+      right: auto;
+      left: 50%;
+      width: clamp(128px, 38vw, 155px);
+      transform: translateX(-50%) rotate(8deg);
+    }
+  }
+
+  .hero_social_media {
+    display: none;
+  }
 }
 
 @media (min-width: 400px) and (max-width: 599.98px) {
-    .hero {
-        width: 100%;
-        height: calc(100svh - 90px);
-        min-height: 360px;
+  .hero {
+    width: 100%;
+    height: calc(100svh - 90px);
+    min-height: 360px;
 
-        .hero_content {
-            height: 100%;
-        }
-
-        .hero_greetings {
-            top: 9%;
-            left: 8px;
-        }
-
-        .hero_title {
-            top: 19%;
-            left: 8px;
-            width: calc(100% - 16px);
-            font-size: clamp(42px, 11vw, 62px);
-            line-height: 1.05;
-
-            span {
-                text-align: center;
-            }
-
-            span:last-child {
-                margin-top: 0.2em;
-            }
-        }
-
-        .hero_contact {
-            right: 8px;
-            bottom: 45%;
-        }
-
-        .hero_photo {
-            top: 60%;
-            right: auto;
-            left: 50%;
-            width: clamp(135px, 32vw, 180px);
-            transform: translateX(-50%) rotate(8deg);
-        }
+    .hero_content {
+      height: 100%;
     }
 
-    .hero_social_media {
-        display: none;
+    .hero_greetings {
+      top: 9%;
+      left: 8px;
     }
+
+    .hero_title {
+      top: 19%;
+      left: 8px;
+      width: calc(100% - 16px);
+      font-size: clamp(42px, 11vw, 62px);
+      line-height: 1.05;
+
+      span {
+        text-align: center;
+      }
+
+      span:last-child {
+        margin-top: 0.2em;
+      }
+    }
+
+    .hero_contact {
+      right: 8px;
+      bottom: 45%;
+    }
+
+    .hero_photo {
+      top: 60%;
+      right: auto;
+      left: 50%;
+      width: clamp(135px, 32vw, 180px);
+      transform: translateX(-50%) rotate(8deg);
+    }
+  }
+
+  .hero_social_media {
+    display: none;
+  }
 }
 
 @media (min-width: 600px) and (max-width: 799.98px) {
-    .hero {
-        width: 100%;
-        height: calc(100svh - 90px);
-        min-height: 400px;
+  .hero {
+    width: 100%;
+    height: calc(100svh - 90px);
+    min-height: 400px;
 
-        .hero_content {
-            height: 100%;
-        }
-
-        .hero_greetings {
-            top: 9%;
-            left: 16px;
-        }
-
-        .hero_title {
-            top: 20%;
-            left: 8px;
-            width: calc(100% - 16px);
-            font-size: clamp(56px, 9.5vw, 76px);
-            line-height: 1.05;
-
-            span {
-                text-align: center;
-            }
-
-            span:last-child {
-                margin-top: 0.2em;
-            }
-        }
-
-        .hero_contact {
-            top: calc(20% + 2.5em);
-            right: 16px;
-            bottom: auto;
-        }
-
-        .hero_photo {
-            top: 55%;
-            right: auto;
-            left: 50%;
-            width: clamp(160px, 28vw, 200px);
-            transform: translateX(-50%) rotate(8deg);
-        }
+    .hero_content {
+      height: 100%;
     }
 
-    .hero_social_media {
-        display: none;
+    .hero_greetings {
+      top: 9%;
+      left: 16px;
     }
+
+    .hero_title {
+      top: 20%;
+      left: 8px;
+      width: calc(100% - 16px);
+      font-size: clamp(56px, 9.5vw, 76px);
+      line-height: 1.05;
+
+      span {
+        text-align: center;
+      }
+
+      span:last-child {
+        margin-top: 0.2em;
+      }
+    }
+
+    .hero_contact {
+      top: calc(20% + 2.5em);
+      right: 16px;
+      bottom: auto;
+    }
+
+    .hero_photo {
+      top: 55%;
+      right: auto;
+      left: 50%;
+      width: clamp(160px, 28vw, 200px);
+      transform: translateX(-50%) rotate(8deg);
+    }
+  }
+
+  .hero_social_media {
+    display: none;
+  }
 }
 
 @media (min-width: 800px) and (max-width: 1195px) {
-    .hero {
-        width: 100%;
-        height: 520px;
+  .hero {
+    width: 100%;
+    height: 520px;
 
-        .hero_title {
-            top: 26%;
-            font-size: clamp(72px, 9vw, 108px);
-        }
-
-        .hero_contact {
-            right: 0;
-            bottom: 0;
-        }
-
-        .hero_photo {
-            right: 3%;
-            width: clamp(150px, 18vw, 190px);
-        }
+    .hero_title {
+      top: 26%;
+      font-size: clamp(72px, 9vw, 108px);
     }
+
+    .hero_contact {
+      right: 0;
+      bottom: 0;
+    }
+
+    .hero_photo {
+      right: 3%;
+      width: clamp(150px, 18vw, 190px);
+    }
+  }
 }

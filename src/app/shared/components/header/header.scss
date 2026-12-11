@@ -1,117 +1,129 @@
 $icons: '/icons/00_Hand-drawn/00_Header/Color option2';
+@use '../../../../styles/fonts' as fonts;
 
 :host(.project-details-header) .nav a:nth-child(-n + 2) {
-    color: #000;
+  color: #000;
 }
 
 :host(.project-details-header) .nav a:nth-child(n + 3) {
-    color: #fff;
+  color: #fff;
 }
 
 :host {
-    display: block;
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 100;
-    width: 100%;
-    background-color: rgba(0, 0, 0, 0.372);
-    transition: top 0.35s ease, background-color 0.4s ease;
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.372);
+  transition:
+    top 0.35s ease,
+    background-color 0.4s ease;
 }
 
 :host(.scrolled) {
-    background-color: rgba(23, 23, 23, 0.95);
+  background-color: rgba(23, 23, 23, 0.95);
 }
 
 // When scrolling down, hide the header upward; when scrolling up, show it again
 :host(.hidden) {
-    top: -8rem; // The offset should be greater than the header height
+  top: -8rem; // The offset should be greater than the header height
 }
 
 // On the project-details page, the first two links are black and may not appear on the dark background
 :host(.project-details-header.scrolled) .nav a {
-    color: #fff;
+  color: #fff;
 }
 
 .header {
-    color: #fff;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 16px;
+  width: 100%;
+  box-sizing: border-box;
+
+  .nav {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-    padding: 16px;
-    width: 100%;
-    box-sizing: border-box;
+    flex: 1;
+    gap: clamp(20px, 4vw, 60px);
 
-    .nav {
-        display: flex;
-        align-items: center;
-        justify-content: space-evenly;
-        flex: 1;
-        gap: clamp(20px, 4vw, 60px);
+    a {
+      font-family: fonts.$font-primary;
+      font-size: fonts.$font-size-header-nav;
+      font-weight: fonts.$font-weight-bold;
+      line-height: fonts.$line-height-header-nav;
+      letter-spacing: fonts.$letter-spacing-header-nav;
+      font-style: normal;
+      white-space: nowrap;
+    }
+  }
+
+  .header-socials {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  // ---------- Logo ----------
+  .logo {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 50%;
+    transition: transform 0.25s ease;
+
+    &:hover,
+    &:focus-visible {
+      transform: scale(0.96);
     }
 
-    .header-socials {
-        display: none;
+    img {
+      display: block;
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+    }
+  }
+
+  // ---------- Nav links + hand-drawn hover images ----------
+  .nav a {
+    position: relative;
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: transform 0.25s ease;
+
+    // Hand-drawn image: initially hidden and fully clipped from the left
+    &::after {
+      content: '';
+      position: absolute;
+      pointer-events: none;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 100% 100%;
+      clip-path: var(--clip-hidden, inset(0 100% 0 0));
+      transition: clip-path 0.4s ease;
     }
 
-    .menu-toggle {
-        display: none;
+    // On hover: draw the image
+    &:hover,
+    &:focus-visible {
+      transform: scale(0.96);
+
+      &::after {
+        clip-path: inset(0);
+      }
     }
-
-    // ---------- Logo ----------
-    .logo {
-        position: relative;
-        display: inline-flex;
-        align-items: center;
-        background-color: #fff;
-        border-radius: 50%;
-        transition: transform 0.25s ease;
-
-        &:hover,
-        &:focus-visible {
-            transform: scale(0.96);
-        }
-
-        img {
-            display: block;
-            width: 30px;
-            height: 30px;
-            object-fit: contain;
-        }
-    }
-
-    // ---------- Nav links + hand-drawn hover images ----------
-    .nav a {
-        position: relative;
-        display: inline-block;
-        color: #fff;
-        text-decoration: none;
-        font-size: 1.1rem;
-        font-weight: bold;
-        white-space: nowrap;
-        transition: transform 0.25s ease;
-
-        // Hand-drawn image: initially hidden and fully clipped from the left
-        &::after {
-            content: '';
-            position: absolute;
-            pointer-events: none;
-            background-repeat: no-repeat;
-            background-position: center;
-            background-size: 100% 100%;
-            clip-path: var(--clip-hidden, inset(0 100% 0 0));
-            transition: clip-path 0.4s ease;
-        }
-
-        // On hover: draw the image
-        &:hover,
-        &:focus-visible {
-            transform: scale(0.96);
-
-            &::after {
-                clip-path: inset(0);
-            }
-        }
-
-    }
+  }
 }
