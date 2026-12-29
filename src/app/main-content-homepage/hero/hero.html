@@ -42,7 +42,7 @@
 <div class="hero_social_media">
     @for (social of socialLinks; track social.label) {
     <a [href]="social.href">
-        <img [src]="social.src" alt="social.label" />
+        <img [src]="social.src" [alt]="social.label" />
     </a>
     }
 </div>

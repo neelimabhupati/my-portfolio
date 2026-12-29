@@ -15,6 +15,6 @@ export const SOCIAL_LINKS = [
   {
     label: 'Email',
     src: '/icons/Email.png',
-    href: 'neelimabhupatide@gmail.com',
+    href: 'mailto:neelimabhupatide@gmail.com',
   },
 ] as const;

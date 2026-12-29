@@ -30,7 +30,7 @@
                 </div>
 
                 <div class="contact__field">
-                    <label for="contact-message">{{ content.messageLabel }}</label>
+                    <label for="contact-message">{{ content.messageLabel | translate }}</label>
                     <textarea id="contact-message" name="message"
                         [placeholder]="content.messagePlaceholder  | translate" rows="3" minlength="10" maxlength="4000"
                         required></textarea>

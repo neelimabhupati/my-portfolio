@@ -21,7 +21,7 @@ export class Footer {
       { label: 'footer.legalNotice', href: '/legal-notice', external: false },
       { label: 'GitHub', href: 'https://github.com/neelimabhupati', external: true },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/neelima-bhupati/', external: true },
-      { label: 'Email', href: 'neelimabhupatide@gmail.com', external: false },
+      { label: 'Email', href: 'mailto:neelimabhupatide@gmail.com', external: false },
     ],
   };
 }
