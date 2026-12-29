@@ -38,4 +38,8 @@ export class Aboutme {
 
   readonly paragraphs = [
     'about.paragraph1', 'about.paragraph2'];
+
+  protected contactMe(): void {
+    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+  }
 }
