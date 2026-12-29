@@ -20,7 +20,7 @@ export class ColleaguesThoughts {
     },
     {
       quote: 'testimonials.quote2',
-      name: 'Patrick wagner',
+      name: 'Patrick Wagner',
       role: 'testimonials.role2',
       profileUrl: 'https://www.linkedin.com/in/patrickwagnerdev/',
     },

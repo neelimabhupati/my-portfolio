@@ -94,7 +94,7 @@ const projects: Project[] = [
   // Add sharkie and pokodex records here too.
   {
     id: 'pokodex',
-    title: 'Pokodex',
+    title: 'Pokédex',
     description: 'projectDetails.projects.pokodex.description',
     implementationDetails: 'projectDetails.projects.pokodex.implementationDetails',
     duration: 'projectDetails.projects.pokodex.duration',

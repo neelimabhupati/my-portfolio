@@ -37,7 +37,7 @@
         "joinDescription": "Join ist eine Angular-Anwendung, bei der sich Nutzer anmelden und anschließend Aufgaben und Kontakte erstellen und verwalten können. Alle Daten werden in Firebase gespeichert. Aufgaben lassen sich per Drag-and-drop zwischen verschiedenen Status verschieben.",
         "sharkieDescription": "Sharkie ist eine JavaScript-Anwendung, die auf objektorientierter Programmierung (OOP) basiert. Sie zeigt, wie sich Code mit Klassen, Vererbung und Kapselung strukturieren lässt, sodass eine modulare und skalierbare Anwendung entsteht.",
         "pokedexDescription": "Pokédex ist ein JavaScript-Projekt, das eine REST-API nutzt. Es zeigt, wie Daten von externen APIs angefordert, verarbeitet und dynamisch in der Benutzeroberfläche dargestellt werden.",
-        "details": "Projekt Angabe"
+        "details": "Projektdetails"
     },
     "testimonials": {
         "eyebrow": "DAS SAGEN ANDERE",
