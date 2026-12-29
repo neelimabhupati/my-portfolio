@@ -1,4 +1,5 @@
-import { Component, inject } from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { RoundSticker } from '../../shared/components/round-sticker/round-sticker';
 import { Header } from '../../shared/components/header/header';
@@ -30,40 +31,15 @@ interface Project {
  */
 export class ProjectDetails {
   private readonly route = inject(ActivatedRoute);
+  private readonly params = toSignal(this.route.paramMap);
+  private readonly projectIndex = computed(() =>
+    projects.findIndex((item) => item.id === this.params()?.get('id')),
+  );
 
-  /**
-   * Gets the project identifier from the route parameters.
-   *
-   * @returns The route project identifier or an empty string.
-   */
-  get projectId(): string {
-    return this.route.snapshot.paramMap.get('id') ?? '';
-  }
-
-  /**
-   * Gets the project matching the current route identifier.
-   *
-   * @returns The matching project or undefined when no match exists.
-   */
-  get project(): Project | undefined {
-    return projects.find(item => item.id === this.projectId);
-  }
-
-  /**
-   * Gets the project that follows the current project.
-   *
-   * @returns The next project or undefined when the current project is unknown.
-   */
-  get nextProject(): Project | undefined {
-    const index = projects.findIndex(item => item.id === this.projectId);
-
-    if (index === -1) {
-      return undefined;
-    }
-
-    const nextIndex = (index + 1) % projects.length;
-    return projects[nextIndex];
-  }
+  protected readonly project = computed<Project | undefined>(() => projects[this.projectIndex()]);
+  protected readonly nextProject = computed(
+    () => projects[(this.projectIndex() + 1) % projects.length],
+  );
 }
 
 const projects: Project[] = [

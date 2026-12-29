@@ -1,6 +1,6 @@
 <app-header class="project-details-header"></app-header>
 
-@if (project) {
+@if (project(); as project) {
 <section class="project-details">
     <a class="go-back" routerLink="/" fragment="my_project">
         {{ 'projectDetails.goBack' | translate }}
@@ -51,7 +51,7 @@
             }
         </div>
 
-        @if (nextProject) {
+        @if (nextProject(); as nextProject) {
         <a class="next-project" [routerLink]="['/projects', nextProject.id]">
             {{ 'projectDetails.nextProject' | translate }}
         </a>
