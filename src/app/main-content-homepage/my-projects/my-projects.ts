@@ -37,20 +37,20 @@ export class MyProjects {
     id: 'join',
     title: 'Join',
     description: 'projects.joinDescription',
-    image: '/images/Projects/Join.png',
-    sticker: '/images/Projects/ENV_Sticker.png',
+    image: '/images/optimized/project_join.webp',
+    sticker: '/images/optimized/featured_sticker.webp',
   };
 
   readonly projects: Project[] = [{
     id: 'sharkie',
     title: 'Sharkie',
     description: 'projects.sharkieDescription',
-    image: '/images/Projects/Sharkie.png',
+    image: '/images/optimized/project_sharkie.webp',
   },
   {
     id: 'pokodex',
     title: 'Pokédex',
     description: 'projects.pokedexDescription',
-    image: '/images/Projects/Pokodex.png',
+    image: '/images/optimized/project_pokedex.webp',
   }];
 }

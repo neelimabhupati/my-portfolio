@@ -19,10 +19,10 @@ export class Skillset {
   readonly peelMessage = 'skillset.peelMessage';
 
   readonly peelAssets = {
-    front: '/images/03_Stickers/01_Skills%20-%20Peel%20off/Default.png',
+    front: '/images/optimized/peel_default.webp',
     arrow: '/images/03_Stickers/Arrow.png',
-    back: '/images/03_Stickers/01_Skills%20-%20Peel%20off/Final.png',
-    transition: '/images/03_Stickers/01_Skills%20-%20Peel%20off/Transition.png'
+    back: '/images/optimized/peel_final.webp',
+    transition: '/images/optimized/peel_transition.webp'
   };
 
   readonly additionalSkills = [

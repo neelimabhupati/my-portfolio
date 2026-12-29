@@ -19,19 +19,19 @@ export class Aboutme {
     {
       label: 'about.basedIn',
       icon: '/icons/LocationIcon.png',
-      image: '/images/Yellow.png.png',
+      image: '/images/optimized/about_yellow.webp',
       className: 'about-status about-status--location',
     },
     {
       label: 'about.relocate',
       icon: '/icons/Relocate.png',
-      image: '/images/Blue.png.png',
+      image: '/images/optimized/about_blue.webp',
       className: 'about-status about-status--relocate',
     },
     {
       label: 'about.remote',
       icon: '/icons/remotework.png',
-      image: '/images/Orange.png.png',
+      image: '/images/optimized/about_orange.webp',
       className: 'about-status about-status--remote',
     },
   ];

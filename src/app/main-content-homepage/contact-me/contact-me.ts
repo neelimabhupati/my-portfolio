@@ -61,8 +61,8 @@ export class ContactMe {
 
   readonly assets = {
     sticker:
-      '/images/03_Stickers/00_Round/01_Color%20option%201-%20Orange.png',
-    stickerLogo: '/icons/letter-n.png',
+      '/images/optimized/round_sticker.webp',
+    stickerLogo: '/images/optimized/letter_n.png',
     arrow:
       '/icons/00_Hand-drawn%20lines/05_Contact/Color%20option%202.png',
 

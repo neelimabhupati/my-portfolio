@@ -44,7 +44,7 @@
     padding: 24px;
     display: flex;
     flex-direction: column;
-    background: url('/images/03_Stickers/02_Testimonials/Color%20option%201/A.png') center / 100% 100% no-repeat;
+    background: url('/images/optimized/testimonial_card.webp') center / 100% 100% no-repeat;
     color: #111;
 
     &:not(:first-child) {
@@ -103,7 +103,7 @@
         position: absolute;
         inset: 0;
         z-index: 1;
-        background: url('/images/03_Stickers/02_Testimonials/Color%20option%201/Hover.png') center / 100% 100% no-repeat;
+        background: url('/images/optimized/testimonial_card_hover.webp') center / 100% 100% no-repeat;
         opacity: 0;
         pointer-events: none;
         transition: opacity 0.25s ease;

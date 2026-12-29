@@ -13,7 +13,7 @@ import { TranslatePipe } from '@ngx-translate/core';
 export class Footer {
   readonly footerData = {
     homeUrl: '/',
-    logoSrc: '/icons/letter-n.png',
+    logoSrc: '/images/optimized/letter_n.png',
     logoAlt: 'Neelima Bhupati',
     copyright: '© Neelima Bhupati',
     year: new Date().getFullYear(),
