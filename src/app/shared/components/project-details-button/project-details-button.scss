@@ -29,3 +29,13 @@ button:hover {
     padding: 6px 8px;
   }
 }
+
+@media (hover: none) {
+  :host {
+    opacity: 1;
+  }
+
+  button {
+    background-color: #2563eb;
+  }
+}
