@@ -10,4 +10,5 @@ export const routes: Routes = [
     { path: '', component: HomePage },
     { path: 'legal-notice', component: Legalnotice },
     { path: 'projects/:id', component: ProjectDetails },
+    { path: '**', redirectTo: '' },
 ];
