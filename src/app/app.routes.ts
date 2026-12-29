@@ -7,8 +7,8 @@ import { Legalnotice } from './legalnotice/legalnotice';
  * Defines the application's page routes.
  */
 export const routes: Routes = [
-    { path: '', component: HomePage },
-    { path: 'legal-notice', component: Legalnotice },
+    { path: '', title: 'Neelima Bhupati | Fullstack Developer', component: HomePage },
+    { path: 'legal-notice', title: 'Impressum / Legal Notice | Neelima Bhupati', component: Legalnotice },
     { path: 'projects/:id', component: ProjectDetails },
     { path: '**', redirectTo: '' },
 ];

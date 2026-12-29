@@ -1,8 +1,10 @@
-import { Component, computed, inject } from '@angular/core';
+import { Component, computed, effect, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
+import { Title } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { RoundSticker } from '../../shared/components/round-sticker/round-sticker';
 import { Header } from '../../shared/components/header/header';
+import { Footer } from '../../shared/components/footer/footer';
 import { TranslatePipe } from '@ngx-translate/core';
 
 /**
@@ -21,7 +23,7 @@ interface Project {
 }
 
 @Component({
-  imports: [RouterLink, RoundSticker, Header, TranslatePipe],
+  imports: [RouterLink, RoundSticker, Header, Footer, TranslatePipe],
   selector: 'app-project-details',
   styleUrl: './project-details.scss',
   templateUrl: './project-details.html',
@@ -31,6 +33,7 @@ interface Project {
  */
 export class ProjectDetails {
   private readonly route = inject(ActivatedRoute);
+  private readonly pageTitle = inject(Title);
   private readonly params = toSignal(this.route.paramMap);
   private readonly projectIndex = computed(() =>
     projects.findIndex((item) => item.id === this.params()?.get('id')),
@@ -40,6 +43,13 @@ export class ProjectDetails {
   protected readonly nextProject = computed(
     () => projects[(this.projectIndex() + 1) % projects.length],
   );
+
+  constructor() {
+    effect(() => {
+      const name = this.project()?.title ?? 'Project not found';
+      this.pageTitle.setTitle(`${name} | Neelima Bhupati`);
+    });
+  }
 }
 
 const projects: Project[] = [
