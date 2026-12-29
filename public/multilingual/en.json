@@ -60,7 +60,10 @@
         "messageLabel": "How can I help you?",
         "messagePlaceholder": "Tell me a little about your project...",
         "consent": "I agree that my details can be used to respond to this message.",
-        "sendLabel": "Send"
+        "sendLabel": "Send",
+        "sendingLabel": "Sending...",
+        "successMessage": "Thank you! Your message has been sent.",
+        "errorMessage": "Your message could not be sent. Please try again later."
     },
     "projectDetails": {
         "goBack": "← Go back",

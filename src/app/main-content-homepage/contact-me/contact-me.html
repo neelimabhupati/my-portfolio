@@ -43,10 +43,18 @@
 
                 <div class="contact__actions">
                     <img class="contact__arrow--mobile" [src]="assets.arrow" alt="" />
-                    <button class="contact__submit" type="submit">
-                        {{ content.sendLabel | translate }}
+                    <button class="contact__submit" type="submit" [disabled]="isSending()">
+                        {{ (isSending() ? content.sendingLabel : content.sendLabel) | translate }}
                     </button>
                 </div>
+
+                <p class="contact__status" role="status" [class.is-error]="status() === 'error'">
+                    @if (status() === 'success') {
+                    {{ content.successMessage | translate }}
+                    } @else if (status() === 'error') {
+                    {{ content.errorMessage | translate }}
+                    }
+                </p>
             </form>
         </div>
     </div>

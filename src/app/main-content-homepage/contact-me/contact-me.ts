@@ -1,5 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, computed, signal } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
+
+type FormStatus = 'idle' | 'sending' | 'success' | 'error';
+
+type ContactPayload = {
+  name: string;
+  email: string;
+  message: string;
+};
 
 type ContactResponse = {
   success?: boolean;
@@ -43,8 +51,13 @@ export class ContactMe {
     messagePlaceholder: 'contact.messagePlaceholder',
     consent: 'contact.consent',
     sendLabel: 'contact.sendLabel',
-
+    sendingLabel: 'contact.sendingLabel',
+    successMessage: 'contact.successMessage',
+    errorMessage: 'contact.errorMessage',
   };
+
+  protected readonly status = signal<FormStatus>('idle');
+  protected readonly isSending = computed(() => this.status() === 'sending');
 
   readonly assets = {
     sticker:
@@ -65,39 +78,39 @@ export class ContactMe {
     event.preventDefault();
 
     const form = event.currentTarget;
-    if (!(form instanceof HTMLFormElement) || !form.reportValidity()) {
+    if (!(form instanceof HTMLFormElement) || this.isSending() || !form.reportValidity()) {
       return;
     }
 
+    this.status.set('sending');
+    try {
+      await this.sendMessage(this.getPayload(form));
+      form.reset();
+      this.status.set('success');
+    } catch {
+      this.status.set('error');
+    }
+  }
+
+  private getPayload(form: HTMLFormElement): ContactPayload {
     const formData = new FormData(form);
-    const payload = {
+    return {
       name: String(formData.get('name') ?? '').trim(),
       email: String(formData.get('email') ?? '').trim(),
       message: String(formData.get('message') ?? '').trim(),
     };
+  }
 
-    try {
-      const response = await fetch('http://localhost:8000/contact.php', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(payload),
-      });
+  private async sendMessage(payload: ContactPayload): Promise<void> {
+    const response = await fetch('http://localhost:8000/contact.php', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const result: unknown = await response.json();
 
-      const result: unknown = await response.json();
-
-      if (!isContactResponse(result)) {
-        throw new Error('PHP endpoint nunchi valid response raledu.');
-      }
-
-      if (!response.ok || result.success !== true) {
-        throw new Error(result.error ?? `Request failed: ${response.status}`);
-      }
-
-      console.info('PHP contact endpoint request accept chesindi.');
-    } catch (error) {
-      console.error('Contact form submit failed:', error);
+    if (!response.ok || !isContactResponse(result) || result.success !== true) {
+      throw new Error(`Request failed: ${response.status}`);
     }
   }
 }
