@@ -8,6 +8,11 @@ import { TranslatePipe } from '@ngx-translate/core';
   selector: 'app-header',
   styleUrl: './header.scss',
   templateUrl: './header.html',
+  host: {
+    '[class.scrolled]': 'isScrolled()',
+    '[class.hidden]': 'isHidden()',
+    '(window:scroll)': 'handleScroll()',
+  },
 })
 /**
  * Provides the header component and its mobile menu state.
@@ -15,6 +20,9 @@ import { TranslatePipe } from '@ngx-translate/core';
 export class Header {
   readonly menuOpen = signal(false);
   readonly socialLinks = SOCIAL_LINKS;
+  protected readonly isScrolled = signal(false);
+  protected readonly isHidden = signal(false);
+  private lastScrollY = 0;
 
   /**
    * Toggles the mobile navigation menu open or closed.
@@ -34,5 +42,11 @@ export class Header {
     this.menuOpen.set(false);
   }
 
-  
+  protected handleScroll(): void {
+    const scrollY = window.scrollY;
+    const isScrollingDown = scrollY > this.lastScrollY;
+    this.isScrolled.set(scrollY > 10);
+    this.isHidden.set(isScrollingDown && scrollY > 100 && !this.menuOpen());
+    this.lastScrollY = scrollY;
+  }
 }

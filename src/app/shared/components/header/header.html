@@ -13,7 +13,21 @@
     </button>
 
     <nav class="nav" aria-label="Main navigation">
-        <a class="nav-about" routerLink="/" fragment="aboutme" (click)="closeMenu()">{{ 'header.aboutMe' | translate }}</a>
+        <a class="nav-about" routerLink="/" fragment="aboutme" (click)="closeMenu()">
+            {{ 'header.aboutMe' | translate }}
+            <svg class="oval" viewBox="0 0 317 126" preserveAspectRatio="none" aria-hidden="true">
+                <mask id="oval-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="317" height="126">
+                    <path class="oval-stroke" pathLength="1"
+                        d="M216 6 L184 6 L158 8 L135 11 L112 16 L90 19 L69 23 L51 29 L35 36 L22 44 L13 53 L10 63 L9 72 L12 82 L23 91 L39 100 L59 106 L84 110 L109 113 L134 114 L159 114 L183 115 L208 113 L233 111 L258 107 L284 101 L298 92 L305 82 L309 72 L307 63 L303 53 L292 44 L276 37 L258 32 L238 28 L218 25 L198 23 L162 26" />
+                </mask>
+                <filter id="oval-filter" color-interpolation-filters="sRGB">
+                    <feFlood class="oval-color" />
+                    <feComposite in2="SourceAlpha" operator="in" />
+                </filter>
+                <image href="/icons/00_Hand-drawn%20lines/00_Header/Color%20option%201/1.png" width="317" height="126"
+                    preserveAspectRatio="none" filter="url(#oval-filter)" mask="url(#oval-mask)" />
+            </svg>
+        </a>
         <a class="nav-skills" routerLink="/" fragment="skills" (click)="closeMenu()">{{ 'header.skills' | translate }}</a>
         <a class="nav-projects" routerLink="/" fragment="my_project" (click)="closeMenu()">{{ 'header.projects' | translate }}</a>
         <a class="nav-contact" routerLink="/" fragment="contact" (click)="closeMenu()">{{ 'header.contact' | translate }}</a>

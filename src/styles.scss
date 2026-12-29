@@ -1,5 +1,13 @@
+@use './styles/fonts' as fonts;
+
 /* You can add global styles to this file, and also import other style files */
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: fonts.$font-primary;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
 }

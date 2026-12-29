@@ -39,7 +39,7 @@
   display: inline-block;
   margin: 0;
   padding: 8px 18px;
-  background-image: url('/icons/00_Hand-drawn%20lines/02_Skills/Color%20option%203.png');
+  background-image: url('/icons/00_Hand-drawn%20lines/02_Skills/Color%20option%201.png');
   background-size: 100% 100%;
 
   white-space: nowrap;
@@ -236,6 +236,10 @@
     display: flex;
     flex-direction: column;
     align-items: flex-end;
+  }
+
+  .skillset-title h2 {
+    font-size: clamp(2.5rem, 13vw, 4rem);
   }
 
   .skillset-description {
