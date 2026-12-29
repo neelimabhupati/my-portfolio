@@ -1,9 +1,10 @@
 import { Component, signal} from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { SOCIAL_LINKS } from '../../data/social-links/social-links';
 import { Languages } from '../languages/languages';
 import { TranslatePipe } from '@ngx-translate/core';
 @Component({
-  imports: [Languages, TranslatePipe],
+  imports: [Languages, RouterLink, TranslatePipe],
   selector: 'app-header',
   styleUrl: './header.scss',
   templateUrl: './header.html',
