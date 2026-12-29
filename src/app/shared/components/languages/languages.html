@@ -1,2 +1,6 @@
-<button type="button" (click)="switchLanguage('de')">DE</button>
-<button type="button" (click)="switchLanguage('en')">EN</button>
+@for (lang of languages; track lang) {
+<button type="button" [class.is-active]="currentLang() === lang" [attr.aria-pressed]="currentLang() === lang"
+    (click)="switchLanguage(lang)">
+    {{ lang }}
+</button>
+}

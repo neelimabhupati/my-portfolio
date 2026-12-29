@@ -1,0 +1,30 @@
+:host {
+  display: flex;
+  gap: 4px;
+}
+
+button {
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 4px;
+  background: #f0f0f0;
+  color: #171717;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.1s ease;
+
+  &:hover {
+    background: #d5d5d5;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #f87a55;
+    outline-offset: 2px;
+  }
+
+  &.is-active {
+    background: #f87a55;
+    font-weight: 700;
+  }
+}
