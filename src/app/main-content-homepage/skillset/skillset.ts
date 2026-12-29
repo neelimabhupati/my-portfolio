@@ -40,7 +40,7 @@ export class Skillset {
     { name: 'Supabase', icon: '/icons/skills/Supabase.png' },
     { name: 'Scrum', icon: '/icons/skills/Scrum.png' },
     { name: 'Git', icon: '/icons/skills/Git.png' },
-    { name: 'Materialdesign', icon: '/icons/skills/Materialdesign.png' },
+    { name: 'Material Design', icon: '/icons/skills/Materialdesign.png' },
   ];
 
   /**

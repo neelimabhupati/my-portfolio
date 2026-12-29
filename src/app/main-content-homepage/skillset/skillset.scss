@@ -51,7 +51,8 @@
 
 .skillset-description {
   min-height: 150px;
-  width: 650px;
+  width: 100%;
+  max-width: 650px;
   margin: 0;
   padding: 24px 32px;
   display: flex;
@@ -71,7 +72,7 @@
 
 .skillset-content {
   width: 100%;
-  max-width: 650px;
+  max-width: 830px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 180px;
@@ -225,7 +226,7 @@
   align-items: center;
 }
 
-@media (max-width: 499px) {
+@media (max-width: 499.98px) {
   // Small mobile
 
   .skillset-heading {
@@ -258,6 +259,10 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 14px 16px;
+  }
+
+  .skill-item figcaption {
+    font-size: 1rem;
   }
 
   .peel-art {

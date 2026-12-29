@@ -73,7 +73,7 @@ const projects: Project[] = [
     description: 'projectDetails.projects.join.description',
     implementationDetails: 'projectDetails.projects.join.implementationDetails',
     duration: 'projectDetails.projects.join.duration',
-    technologies: ['HTML', 'CSS', 'TypeScript', 'Angular', 'Firebase', 'Materialdesign', 'Scrum'],
+    technologies: ['HTML', 'CSS', 'TypeScript', 'Angular', 'Firebase', 'Material Design', 'Scrum'],
     image: '/images/Projects/Join.png',
     liveUrl: 'https://neelimabhupati.github.io/join',
     githubUrl: 'https://github.com/neelimabhupati/join',
