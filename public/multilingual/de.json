@@ -81,17 +81,17 @@
             "join": {
                 "description": "Join ist eine Angular-Anwendung, in der Nutzer Aufgaben und Kontakte erstellen und verwalten können. Die Daten werden in Supabase gespeichert. Aufgaben lassen sich per Drag-and-drop zwischen Status verschieben.",
                 "implementationDetails": "Nach der Anmeldung können Nutzer Aufgaben und Kontakte verwalten. Die Daten werden in Supabase gespeichert; Aufgaben lassen sich per Drag-and-drop zwischen Status verschieben.",
-                "duration": "Projektdauer noch nicht eingetragen"
+                "duration": "3 Wochen"
             },
             "sharkie": {
                 "description": "Führe Sharkie durch Schwärme von Kugelfischen und Quallen und stelle dich dem Endgegner, dem bösen Orca Stressed Willy!",
                 "implementationDetails": "Sharkie wurde mit JavaScript entwickelt und folgt den Prinzipien der objektorientierten Programmierung (OOP). Klassen, Vererbung und Kapselung sorgen für eine modulare und erweiterbare Anwendung.",
-                "duration": "Projektdauer noch nicht eingetragen"
+                "duration": "2 Wochen"
             },
             "pokodex": {
                 "description": "Der Pokédex ist eine Webanwendung, in der Pokémon und detaillierte Informationen angezeigt werden. Die Daten werden dynamisch geladen und interaktiv dargestellt.",
                 "implementationDetails": "Dieses Projekt konzentriert sich auf JavaScript und die Nutzung einer REST-API. Es ruft Daten von einer externen API ab, verarbeitet sie und zeigt sie dynamisch an.",
-                "duration": "Projektdauer noch nicht eingetragen"
+                "duration": "1 Woche"
             }
         }
     },

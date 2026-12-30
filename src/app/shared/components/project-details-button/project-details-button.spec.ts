@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { ProjectDetailsButton } from './project-details-button';
 
 describe('ProjectDetailsButton', () => {
   let component: ProjectDetailsButton;

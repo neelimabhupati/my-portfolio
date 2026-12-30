@@ -62,9 +62,6 @@ export class ContactMe {
   protected readonly isSending = computed(() => this.status() === 'sending');
 
   readonly assets = {
-    sticker:
-      '/images/optimized/round_sticker.webp',
-    stickerLogo: '/images/optimized/letter_n.png',
     arrow:
       '/icons/00_Hand-drawn%20lines/05_Contact/Color%20option%202.png',
 

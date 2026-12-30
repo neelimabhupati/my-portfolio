@@ -77,7 +77,6 @@ const projects: Project[] = [
     githubUrl: 'https://github.com/neelimabhupati/Sharkie_Game',
   },
 
-  // Add sharkie and pokodex records here too.
   {
     id: 'pokodex',
     title: 'Pokédex',
