@@ -1,0 +1,35 @@
+<section class="legal-hero">
+    <app-header />
+
+    <div class="legal-hero__title">
+        <h1>{{ 'privacyPolicy.title' | translate }}</h1>
+    </div>
+</section>
+
+<main class="legal-content">
+    <section class="legal-section">
+        <h2>{{ 'privacyPolicy.controllerHeading' | translate }}</h2>
+        <p>{{ 'privacyPolicy.controllerText' | translate }}</p>
+        <address>
+            @for (line of owner.addressLines; track line) {
+            {{ line }}<br>
+            }
+            {{ 'legalNotice.country' | translate }}<br>
+            {{ 'legalNotice.emailLabel' | translate }}
+            <a [href]="'mailto:' + owner.email">{{ owner.email }}</a>
+        </address>
+    </section>
+
+    @for (section of sections; track section.title) {
+    <section class="legal-section">
+        <h2>{{ section.title | translate }}</h2>
+        @for (paragraph of section.paragraphs; track paragraph) {
+        <p>{{ paragraph | translate }}</p>
+        }
+    </section>
+    }
+
+    <p>{{ 'privacyPolicy.updated' | translate }}</p>
+</main>
+
+<app-footer />

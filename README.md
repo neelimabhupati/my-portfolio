@@ -1,59 +1,71 @@
-# MyPortfolio
+# Neelima Bhupati – Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.6.
+My personal portfolio as a fullstack developer, built with Angular. It introduces me, my skills and three of my projects, and has a contact form.
 
-## Development server
+## Features
 
-To start a local development server, run:
+- **Two languages:** German and English, and the site remembers your choice
+- **Responsive:** made for phones, tablets and desktops
+- **Project pages:** a page for each project with details, a live demo and the source code
+- **Contact form:** checks the input and shows whether the message was sent
+- **Hand-drawn look:** torn paper, stickers and animated drawings in the menu
 
-```bash
-ng serve
-```
+## Projects
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+| Project | What it is | Built with | Links |
+|---|---|---|---|
+| Join | Task and contact manager with a drag-and-drop board (group project) | Angular, TypeScript, Supabase | [Demo](https://join-3327.developerakademie.net) · [Code](https://github.com/neelimabhupati/join) |
+| Sharkie | Underwater game with a final boss | JavaScript (object-oriented) | [Demo](https://neelimaranibhupati.developerakademie.net/Sharkie_Game/) · [Code](https://github.com/neelimabhupati/Sharkie_Game) |
+| Pokédex | Browse Pokémon and see their details | JavaScript, REST API | [Demo](https://neelimaranibhupati.developerakademie.net/Pokedex/) · [Code](https://github.com/neelimabhupati/Pokedex) |
 
-## Code scaffolding
+## Technologies
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Angular 22 and TypeScript
+- SCSS
+- ngx-translate for the two languages
+- PHP for sending the contact form
 
-```bash
-ng generate component component-name
-```
+## Run it locally
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+You need [Node.js](https://nodejs.org/) and npm.
 
 ```bash
-ng test
+git clone https://github.com/neelimabhupati/my-portfolio.git
+cd my-portfolio
+npm install
+npm start
 ```
 
-## Running end-to-end tests
+The site opens at `http://localhost:4200/`.
 
-For end-to-end (e2e) testing, run:
+To try the contact form, you also need [PHP](https://www.php.net/). Start it in a second terminal:
 
 ```bash
-ng e2e
+php -S localhost:8000 -t backend
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Emails are only sent if PHP can send mail on your computer. Otherwise the form shows an error message.
 
-## Additional Resources
+## Build
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```bash
+npm run build
+```
+
+The finished site is in the `dist/` folder.
+
+## Folder structure
+
+```
+backend/                          PHP script for the contact form
+public/                           images, icons, fonts and translations
+src/app/
+├── main-content-homepage/        sections of the home page
+├── main-content-sub-detailpage/  project pages
+├── legalnotice/                  legal notice
+└── shared/                       header, footer and other shared parts
+```
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/neelima-bhupati/) · [GitHub](https://github.com/neelimabhupati)

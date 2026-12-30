@@ -1,4 +1,5 @@
 import { Component, computed, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
 
 type FormStatus = 'idle' | 'sending' | 'success' | 'error';
@@ -30,7 +31,7 @@ function isContactResponse(value: unknown): value is ContactResponse {
 }
 
 @Component({
-  imports: [TranslatePipe],
+  imports: [RouterLink, TranslatePipe],
   selector: 'app-contact-me',
   styleUrl: './contact-me.scss',
   templateUrl: './contact-me.html',
@@ -50,6 +51,7 @@ export class ContactMe {
     messageLabel: 'contact.messageLabel',
     messagePlaceholder: 'contact.messagePlaceholder',
     consent: 'contact.consent',
+    privacyLink: 'contact.privacyLink',
     sendLabel: 'contact.sendLabel',
     sendingLabel: 'contact.sendingLabel',
     successMessage: 'contact.successMessage',

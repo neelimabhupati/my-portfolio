@@ -34,7 +34,7 @@
         "intro1": "Drei Projekte zeigen auf unterschiedliche Weise, wie ich fürs Web entwickle. Schau dich um, klicke dich durch und probiere sie selbst aus.",
         "intro2": "Kämpfe dich durch drei immer schwieriger werdende Level in einem Fantasy-Jump-and-Run, entdecke dein Lieblings-Pokémon im Pokédex oder organisiere deine Aufgaben auf einem Kanban-Board mit cleveren Funktionen.",
         "intro3": "Probier sie einfach aus!",
-        "joinDescription": "Join ist eine Angular-Anwendung, bei der sich Nutzer anmelden und anschließend Aufgaben und Kontakte erstellen und verwalten können. Alle Daten werden in Firebase gespeichert. Aufgaben lassen sich per Drag-and-drop zwischen verschiedenen Status verschieben.",
+        "joinDescription": "Join ist eine Angular-Anwendung, bei der sich Nutzer anmelden und anschließend Aufgaben und Kontakte erstellen und verwalten können. Alle Daten werden in Supabase gespeichert. Aufgaben lassen sich per Drag-and-drop zwischen verschiedenen Status verschieben.",
         "sharkieDescription": "Sharkie ist eine JavaScript-Anwendung, die auf objektorientierter Programmierung (OOP) basiert. Sie zeigt, wie sich Code mit Klassen, Vererbung und Kapselung strukturieren lässt, sodass eine modulare und skalierbare Anwendung entsteht.",
         "pokedexDescription": "Pokédex ist ein JavaScript-Projekt, das eine REST-API nutzt. Es zeigt, wie Daten von externen APIs angefordert, verarbeitet und dynamisch in der Benutzeroberfläche dargestellt werden.",
         "details": "Projektdetails"
@@ -60,6 +60,7 @@
         "messageLabel": "Wie kann ich dir helfen?",
         "messagePlaceholder": "Erzähl mir etwas über dein Projekt ...",
         "consent": "Ich bin damit einverstanden, dass meine Angaben zur Beantwortung dieser Nachricht verwendet werden.",
+        "privacyLink": "Zur Datenschutzerklärung",
         "sendLabel": "Senden",
         "sendingLabel": "Wird gesendet ...",
         "successMessage": "Vielen Dank! Deine Nachricht wurde gesendet.",
@@ -78,8 +79,8 @@
         "notFound": "Projekt nicht gefunden.",
         "projects": {
             "join": {
-                "description": "Join ist eine Angular-Anwendung, in der Nutzer Aufgaben und Kontakte erstellen und verwalten können. Die Daten werden in Firebase gespeichert. Aufgaben lassen sich per Drag-and-drop zwischen Status verschieben.",
-                "implementationDetails": "Nach der Anmeldung können Nutzer Aufgaben und Kontakte verwalten. Die Daten werden in Firebase gespeichert; Aufgaben lassen sich per Drag-and-drop zwischen Status verschieben.",
+                "description": "Join ist eine Angular-Anwendung, in der Nutzer Aufgaben und Kontakte erstellen und verwalten können. Die Daten werden in Supabase gespeichert. Aufgaben lassen sich per Drag-and-drop zwischen Status verschieben.",
+                "implementationDetails": "Nach der Anmeldung können Nutzer Aufgaben und Kontakte verwalten. Die Daten werden in Supabase gespeichert; Aufgaben lassen sich per Drag-and-drop zwischen Status verschieben.",
                 "duration": "Projektdauer noch nicht eingetragen"
             },
             "sharkie": {
@@ -112,7 +113,33 @@
         "projectsHeading": "Nutzung der Projekte",
         "projectsText": "Die hier gezeigten Projekte und Live-Tests sind Demo-Anwendungen zu Lern- und Präsentationszwecken. Bitte gib keine echten oder sensiblen personenbezogenen Daten ein. Es wird keine Garantie dafür übernommen, dass die Projekte dauerhaft verfügbar oder fehlerfrei sind."
     },
+    "privacyPolicy": {
+        "title": "Datenschutz\u00aderklärung",
+        "controllerHeading": "Verantwortliche Person",
+        "controllerText": "Verantwortlich für die Verarbeitung personenbezogener Daten auf dieser Website ist:",
+        "overviewHeading": "Kurz gesagt",
+        "overviewText": "Du kannst diese Website besuchen, ohne mir mitzuteilen, wer du bist. Ich verwende kein Tracking, keine Analyse-Tools, keine Werbung und keine Cookies. Schriften und Bilder liegen auf dieser Website selbst und werden nicht von anderen Unternehmen geladen.",
+        "hostingHeading": "Hosting und Server-Protokolle",
+        "hostingText1": "Diese Website liegt auf den Servern eines externen Hosting-Anbieters. Wenn du eine Seite öffnest, sendet dein Browser automatisch technische Daten an den Server: deine IP-Adresse, Datum und Uhrzeit, die aufgerufene Seite, die zuvor besuchte Seite sowie Browser und Betriebssystem.",
+        "hostingText2": "Diese Daten sind nötig, um die Website auszuliefern und sicher zu betreiben. Rechtsgrundlage ist mein berechtigtes Interesse an einer sicheren und funktionierenden Website (Art. 6 Abs. 1 lit. f DSGVO). Die Daten werden gelöscht, sobald sie für diesen Zweck nicht mehr benötigt werden.",
+        "contactHeading": "Kontaktformular und E-Mail",
+        "contactText1": "Wenn du das Kontaktformular nutzt, erhalte ich deinen Namen, deine E-Mail-Adresse und deine Nachricht per E-Mail. Ich verwende diese Angaben nur, um dir zu antworten. Die Website selbst speichert sie nicht in einer Datenbank.",
+        "contactText2": "Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Geht es in deiner Nachricht um einen Vertrag oder eine Stelle, gilt zusätzlich Art. 6 Abs. 1 lit. b DSGVO. Du kannst deine Einwilligung jederzeit per E-Mail an mich widerrufen. Die bis dahin erfolgte Verarbeitung bleibt rechtmäßig.",
+        "contactText3": "Ich lösche deine Nachricht, wenn dein Anliegen erledigt ist und keine gesetzlichen Aufbewahrungsfristen gelten.",
+        "googleHeading": "E-Mail-Dienst (Gmail)",
+        "googleText": "Ich empfange Nachrichten mit Gmail, einem Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Nachrichten, die du mir schickst, werden deshalb auf Servern von Google gespeichert. Dabei können Daten auch in die USA übertragen werden. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert.",
+        "storageHeading": "Gespeicherte Sprache",
+        "storageText": "Wenn du eine Sprache auswählst, speichert die Website deine Auswahl („de“ oder „en“) im lokalen Speicher deines Browsers, damit die Seite beim nächsten Besuch in der richtigen Sprache erscheint. Diese Information bleibt auf deinem Gerät und wird nicht an mich gesendet. Sie ist für die von dir gewählte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst sie jederzeit in den Einstellungen deines Browsers löschen.",
+        "linksHeading": "Links zu anderen Websites",
+        "linksText": "Diese Website enthält Links zu anderen Websites, zum Beispiel zu GitHub, LinkedIn und meinen Live-Demos. Daten werden erst dann dorthin übertragen, wenn du einen Link anklickst. Dort gelten die Datenschutzerklärungen der jeweiligen Anbieter.",
+        "rightsHeading": "Deine Rechte",
+        "rightsText1": "Du hast das Recht auf Auskunft über deine Daten (Art. 15 DSGVO), auf Berichtigung (Art. 16), Löschung (Art. 17) und Einschränkung der Verarbeitung (Art. 18) sowie auf Datenübertragbarkeit (Art. 20). Eine E-Mail an mich genügt.",
+        "rightsText2": "Einer Verarbeitung, die auf berechtigtem Interesse beruht, kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO).",
+        "rightsText3": "Du kannst dich außerdem bei einer Datenschutzbehörde beschweren. Für mich zuständig ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA) in Ansbach.",
+        "updated": "Stand: Dezember 2026"
+    },
     "footer": {
-        "legalNotice": "Impressum"
+        "legalNotice": "Impressum",
+        "privacyPolicy": "Datenschutz"
     }
 }

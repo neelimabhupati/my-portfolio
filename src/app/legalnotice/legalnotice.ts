@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { Header } from '../shared/components/header/header';
 import { Footer } from '../shared/components/footer/footer';
 import { TranslatePipe } from '@ngx-translate/core';
+import { OWNER } from '../shared/data/owner';
 
 @Component({
   imports: [Header, Footer, TranslatePipe],
@@ -18,13 +19,13 @@ export class Legalnotice {
     title: 'legalNotice.title',
     address: {
       heading: 'legalNotice.addressHeading',
-      lines: ['Neelimarani Bhupati', 'Angelbrechting', '85586 Poing'],
+      lines: OWNER.addressLines,
       country: 'legalNotice.country',
     },
     contact: {
       heading: 'legalNotice.contactHeading',
       emailLabel: 'legalNotice.emailLabel',
-      email: 'neelimabhupatide@gmail.com',
+      email: OWNER.email,
     },
     sections: [
       {

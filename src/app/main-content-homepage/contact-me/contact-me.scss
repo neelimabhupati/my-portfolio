@@ -120,6 +120,15 @@
             margin: 1px 0 0;
             accent-color: #315dff;
         }
+
+        a {
+            color: inherit;
+
+            &:hover,
+            &:focus-visible {
+                color: #ffd21f;
+            }
+        }
     }
 
     &__submit {

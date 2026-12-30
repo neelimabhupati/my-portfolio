@@ -34,7 +34,7 @@
         "intro1": "Three projects, three ways to see how I build for the web. Take a look, click around and try them out yourself.",
         "intro2": "Fight through three increasingly hard levels in a fantasy jump-and-run, find out who your favourite Pokémon is in a Pokédex, or organise your tasks in a kanban board full of clever little features.",
         "intro3": "Go ahead and give them a try!",
-        "joinDescription": "Join is an Angular application where users can sign in and then create and manage tasks and contacts, with all data stored in Firebase. Tasks can be moved between different statuses by simple drag & drop.",
+        "joinDescription": "Join is an Angular application where users can sign in and then create and manage tasks and contacts, with all data stored in Supabase. Tasks can be moved between different statuses by simple drag & drop.",
         "sharkieDescription": "Sharkie is a JavaScript application built around Object-Oriented Programming (OOP). It shows how to organize code with classes, inheritance and encapsulation, resulting in an application that is modular and easy to scale.",
         "pokedexDescription": "Pokédex is a JavaScript project centered on working with a REST API. It shows how to request data from external APIs, process it, and render it dynamically in the interface.",
         "details": "Project details"
@@ -60,6 +60,7 @@
         "messageLabel": "How can I help you?",
         "messagePlaceholder": "Tell me a little about your project...",
         "consent": "I agree that my details can be used to respond to this message.",
+        "privacyLink": "Read the privacy policy",
         "sendLabel": "Send",
         "sendingLabel": "Sending...",
         "successMessage": "Thank you! Your message has been sent.",
@@ -78,8 +79,8 @@
         "notFound": "Project not found.",
         "projects": {
             "join": {
-                "description": "Join is an Angular application where users can sign in, create and manage tasks and contacts. Data is stored in Firebase, and tasks can be moved between statuses using drag and drop.",
-                "implementationDetails": "This Angular application lets users manage tasks and contacts after signing in. The data is stored in Firebase, and tasks can be moved between statuses using drag and drop.",
+                "description": "Join is an Angular application where users can sign in, create and manage tasks and contacts. Data is stored in Supabase, and tasks can be moved between statuses using drag and drop.",
+                "implementationDetails": "This Angular application lets users manage tasks and contacts after signing in. The data is stored in Supabase, and tasks can be moved between statuses using drag and drop.",
                 "duration": "Project duration not added yet"
             },
             "sharkie": {
@@ -112,7 +113,33 @@
         "projectsHeading": "Use of the projects",
         "projectsText": "The projects and live demos on this site are sample applications made for learning and presentation purposes. Please do not enter any real or sensitive personal data. I cannot guarantee that the projects will stay online permanently or work without errors."
     },
+    "privacyPolicy": {
+        "title": "Privacy policy",
+        "controllerHeading": "Who is responsible",
+        "controllerText": "The person responsible for processing personal data on this website is:",
+        "overviewHeading": "In short",
+        "overviewText": "You can visit this website without telling me who you are. I use no tracking, no analytics tools, no advertising and no cookies. Fonts and images are stored on this website itself and are not loaded from other companies.",
+        "hostingHeading": "Hosting and server logs",
+        "hostingText1": "This website is stored on the servers of an external hosting provider. When you open a page, your browser automatically sends technical data to the server: your IP address, the date and time, the page you opened, the page you came from, and your browser and operating system.",
+        "hostingText2": "This data is needed to deliver the website and keep it secure. The legal basis is my legitimate interest in a secure and working website (Art. 6 (1) (f) GDPR). The data is deleted as soon as it is no longer needed for this purpose.",
+        "contactHeading": "Contact form and email",
+        "contactText1": "If you use the contact form, I receive your name, your email address and your message by email. I use this information only to answer you. The website itself does not save it in a database.",
+        "contactText2": "The legal basis is your consent (Art. 6 (1) (a) GDPR). If your message is about a contract or a job, Art. 6 (1) (b) GDPR also applies. You can withdraw your consent at any time by sending me an email. This does not affect processing that took place before.",
+        "contactText3": "I delete your message when it has been dealt with and no legal retention period applies.",
+        "googleHeading": "Email service (Gmail)",
+        "googleText": "I receive messages with Gmail, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Messages that you send me are therefore stored on Google servers. Data may also be transferred to the USA. Google LLC is certified under the EU-US Data Privacy Framework.",
+        "storageHeading": "Saved language",
+        "storageText": "If you choose a language, the website saves your choice (“de” or “en”) in the local storage of your browser, so that the page appears in the right language next time. This information stays on your device and is not sent to me. It is needed for the function you chose (§ 25 (2) no. 2 TDDDG). You can delete it at any time in your browser settings.",
+        "linksHeading": "Links to other websites",
+        "linksText": "This website links to other websites, such as GitHub, LinkedIn and my live demos. Data is only sent to them when you click a link. Their own privacy policies apply there.",
+        "rightsHeading": "Your rights",
+        "rightsText1": "You have the right to access your data (Art. 15 GDPR), to have it corrected (Art. 16), deleted (Art. 17) or restricted (Art. 18), and to receive it in a common format (Art. 20). An email to me is enough.",
+        "rightsText2": "You can object to processing that is based on legitimate interest at any time, for reasons arising from your particular situation (Art. 21 GDPR).",
+        "rightsText3": "You can also complain to a data protection authority. The authority responsible for me is the Bavarian State Office for Data Protection Supervision (Bayerisches Landesamt für Datenschutzaufsicht, BayLDA) in Ansbach.",
+        "updated": "Last updated: December 2026"
+    },
     "footer": {
-        "legalNotice": "Legal Notice"
+        "legalNotice": "Legal Notice",
+        "privacyPolicy": "Privacy Policy"
     }
 }
